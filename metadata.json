@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 2026 교육과정 박람회 학업 설계 스마트 활동지",
+  "description": "2026 교육과정 박람회의 1번부터 9번 과정의 학업 및 전공 설계를 차근차근 기록하고 완성할 수 있는 스마트 활동지 가이드 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
